@@ -15,7 +15,7 @@ int main()
     for(i = 0; i < n; i++)
     {
         a[i] = rand() % 1000;
-        printf("%d ", a[i]);
+        printf("%f ", a[i]);
     }
 
     start = clock();
